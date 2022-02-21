@@ -1,1 +1,1 @@
-![slide6](https://github.com/ishanfdo18098/CO225-Java-Project/blob/main/Wiki/Images/slide6png)
+![slide6](https://github.com/ishanfdo18098/CO225-Java-Project/blob/main/Wiki/Images/slide6.png)
