@@ -4,8 +4,8 @@
 * ## [Why this project?](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Project-Idea)
 ## Project Presentation
 * ## [TOPIC](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/TOPIC)
-* ## [TEAM](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Slide2)
-* ## [CONTENTS](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Slide3)
-* ## [PROJECT IDENTIFICATION](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Slide4)
-* ## [OBJECTIVES](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Slide5)
-* ## [DATA FLOW](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Slide6)
+* ## [TEAM](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/TEAM)
+* ## [CONTENTS](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/CONTENTS)
+* ## [PROJECT IDENTIFICATION](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/PROJECT IDENTIFICATION)
+* ## [OBJECTIVES](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/OBJECTIVES)
+* ## [DATA FLOW](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/DATA FLOW)
