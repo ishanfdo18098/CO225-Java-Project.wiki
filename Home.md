@@ -1,2 +1,1 @@
-Welcome to the CO225-Java-Project wiki!
-asdfsdf
+![home](https://github.com/ishanfdo18098/CO225-Java-Project/blob/main/Wiki/Images/home.png)
