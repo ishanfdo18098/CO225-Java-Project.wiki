@@ -1,12 +1,11 @@
-## Welcome to Project Wiki
-* ## [Home](https://github.com/ishanfdo18098/CO225-Java-Project/wiki)
-## Project Idea
-* ## [Why this project?](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Project-Idea)
-## Project Presentation
-* ## [TOPIC](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/TOPIC)
-* ## [TEAM](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/TEAM)
-* ## [CONTENTS](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/CONTENTS)
-* ## [PROJECT IDENTIFICATION](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/PROJECT-IDENTIFICATION)
-* ## [OBJECTIVES](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/OBJECTIVES)
-* ## [DATA FLOW](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/DATA-FLOW)
-### test
+### Welcome to Project Wiki
+* [Home](https://github.com/ishanfdo18098/CO225-Java-Project/wiki)
+### Project Idea
+* [Why this project?](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/Project-Idea)
+### Project Presentation
+* [TOPIC](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/TOPIC)
+* [TEAM](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/TEAM)
+* [CONTENTS](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/CONTENTS)
+* [PROJECT IDENTIFICATION](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/PROJECT-IDENTIFICATION)
+* [OBJECTIVES](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/OBJECTIVES)
+* [DATA FLOW](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/DATA-FLOW)
