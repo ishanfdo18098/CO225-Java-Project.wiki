@@ -12,3 +12,4 @@
 ### Backend API
 * [TEST](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/test)
 * [LOGIN](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/LOGIN)
+* [REGISTER](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/REGISTER)
