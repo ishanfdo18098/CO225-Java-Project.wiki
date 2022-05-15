@@ -10,4 +10,5 @@
 * [OBJECTIVES](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/OBJECTIVES)
 * [DATA FLOW](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/DATA-FLOW)
 ### Backend API
-* [LOGIN]()
+* [TEST](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/test)
+* [LOGIN](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/test)
