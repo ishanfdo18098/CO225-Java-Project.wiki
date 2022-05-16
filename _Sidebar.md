@@ -14,3 +14,4 @@
 * [LOGIN](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/LOGIN)
 * [REGISTER](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/REGISTER)
 * [CRYPTO_PRICE](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/CRYPTO_PRICE)
+* [CSV_CONTENTS_ALL](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/CSV_CONTENTS_ALL)
