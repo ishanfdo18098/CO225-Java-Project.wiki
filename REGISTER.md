@@ -1,3 +1,5 @@
+To register through the android app
+
 URL - http://bidcoinco225.tk:8080/api/users/registerNewUser
 
 Request Method - POST
