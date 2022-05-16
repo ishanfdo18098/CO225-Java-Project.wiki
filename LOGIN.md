@@ -12,10 +12,12 @@ Request Body ->
 
 Response if login is successful -> 
 {
-    "isPasswordCorrect": true
+    "isPasswordCorrect": true,
+    "isAdmin": false
 }
 
 if unsuccesful -> 
 {
-    "isPasswordCorrect": false
+    "isPasswordCorrect": false,
+    "isAdmin": false
 }
