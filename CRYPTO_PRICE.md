@@ -1,3 +1,5 @@
+Gets the current price from the CoinGecko API and returns it
+
 URL - http://bidcoinco225.tk:8080/api/crypto/{cryptoName}
 
 Method - GET
