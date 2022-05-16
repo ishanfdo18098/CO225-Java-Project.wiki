@@ -1,3 +1,5 @@
+To login through the android app
+
 URL - http://bidcoinco225.tk:8080/api/users/login
 
 Request Type - POST
