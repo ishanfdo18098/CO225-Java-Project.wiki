@@ -5,7 +5,7 @@ URL - http://bidcoinco225.tk:8080/api/top10/
 Method - GET
 
 Sample response - 
-
+```json
 [
 {
 "name": "Bitcoin",
@@ -58,3 +58,4 @@ Sample response -
 "priceInUSD": 170.28
 }
 ]
+```
