@@ -19,3 +19,4 @@
 * [TOP_10_CRYPTO](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/TOP_10_CRYPTO)
 * [VIEW_ALL_BIDS](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/VIEW_ALL_BIDS)
 * [START_NEW_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/START_NEW_BID)
+* [VIEW_INSERTED_BIDS_ON_RUNNING_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/VIEW_INSERTED_BIDS_ON_RUNNING_BID)
