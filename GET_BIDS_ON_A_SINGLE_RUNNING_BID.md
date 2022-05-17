@@ -1,4 +1,4 @@
-URL - http://bitcoinco225.tk:8080/api/bids/getInsertedBidsOnRunningBid/bitcoin
+URL - http://bidcoinco225.tk:8080/api/bids/getInsertedBidsOnRunningBid/bitcoin
 
 Method - GET
 
