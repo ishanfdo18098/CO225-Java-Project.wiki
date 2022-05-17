@@ -1,6 +1,6 @@
 Used by admin to start a new bid.
 
-URL - http://bidcoinco225.tk:8080/api/bids/addBid
+URL - http://bidcoinco225.tk:8080/api/bids/createBid
 
 Method - POST
 
