@@ -1,4 +1,4 @@
-URL - http://localhost:8080/api/bids/allInsertedBids
+URL - http://bidcoinco225.tk:8080/api/bids/allInsertedBids
 
 Method - GET
 
