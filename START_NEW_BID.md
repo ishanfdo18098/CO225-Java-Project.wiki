@@ -4,6 +4,8 @@ URL - http://bidcoinco225.tk:8080/api/bids/createBid
 
 Method - POST
 
+Note - Only one bid from one type can be running at any time. (Two bids of Bitcoin cannot be running at the same time)
+
 Sample Request - 
 ```json 
 {
