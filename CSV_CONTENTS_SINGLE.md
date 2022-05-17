@@ -6,8 +6,11 @@ Method : GET
 
 Sample request - http://bidcoinco225.tk:8080/api/csv/1
 
-Sample response - {
+Sample response - 
+```json
+{
 "symbol": "Bitcoin",
 "name": "BTC",
 "rank": 1
 }
+```
