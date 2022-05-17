@@ -6,4 +6,28 @@ Method - GET
 
 Returns all the records in the CSV file as JSON.
 
-Sample - [{"symbol":"Bitcoin","name":"BTC","rank":1},{"symbol":"Ethereum","name":"ETH","rank":2},{"symbol":"Ripple","name":"XRP","rank":3},{"symbol":"Bitcoin Cash","name":"BCH","rank":4},{"symbol":"Litecoin","name":"LTC","rank":5}
+Sample - 
+```json
+[
+{
+"symbol": "BTC",
+"name": "Bitcoin",
+"rank": 1
+},
+{
+"symbol": "ETH",
+"name": "Ethereum",
+"rank": 2
+},
+{
+"symbol": "XRP",
+"name": "Ripple",
+"rank": 3
+},
+{
+"symbol": "BCH",
+"name": "Bitcoin Cash",
+"rank": 4
+}
+]
+```
