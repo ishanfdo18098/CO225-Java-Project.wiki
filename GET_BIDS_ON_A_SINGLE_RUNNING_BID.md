@@ -1,6 +1,8 @@
-URL - http://bidcoinco225.tk:8080/api/bids/getInsertedBidsOnRunningBid/bitcoin
+URL - http://bidcoinco225.tk:8080/api/bids/getInsertedBidsOnRunningBid/{cryptoName}
 
 Method - GET
+
+Sample request - http://bidcoinco225.tk:8080/api/bids/getInsertedBidsOnRunningBid/bitcoin
 
 Sample response - 
 ```json
