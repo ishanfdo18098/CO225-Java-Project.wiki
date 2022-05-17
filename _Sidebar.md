@@ -21,3 +21,4 @@
 * [START_NEW_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/START_NEW_BID)
 * [VIEW_INSERTED_BIDS_ON_RUNNING_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/VIEW_INSERTED_BIDS_ON_RUNNING_BID)
 * [GET_BIDS_ON_A_SINGLE_RUNNING_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/GET_BIDS_ON_A_SINGLE_RUNNING_BID)
+* [INSERT_NEW_BID_ON_RUNNING_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/INSERT_NEW_BID_ON_RUNNING_BID)
