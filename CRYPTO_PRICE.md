@@ -6,7 +6,10 @@ Method - GET
 
 Sample Request - http://bidcoinco225.tk:8080/api/crypto/bitcoin
 
-Sample Response - {
+Sample Response -
+```json 
+{
 "cryptoName": "bitcoin",
 "priceInUSD": 30430
 }
+```
