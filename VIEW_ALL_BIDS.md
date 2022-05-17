@@ -1,6 +1,6 @@
 View all current bids running
 
-URL - http://localhost:8080/api/bids/all
+URL - http://bidcoinco225.tk:8080/api/bids/all
 
 Method - GET
 
