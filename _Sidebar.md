@@ -23,3 +23,4 @@
 * [GET_BIDS_ON_A_SINGLE_RUNNING_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/GET_BIDS_ON_A_SINGLE_RUNNING_BID)
 * [INSERT_NEW_BID_ON_RUNNING_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/INSERT_NEW_BID_ON_RUNNING_BID)
 * [VIEW_ALL_WON_BIDS](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/VIEW_ALL_WON_BIDS)
+* [ADMIN_CANCEL_BID](https://github.com/ishanfdo18098/CO225-Java-Project/wiki/ADMIN_CANCEL_BID)
